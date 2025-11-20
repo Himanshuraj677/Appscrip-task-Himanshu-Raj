@@ -1,0 +1,121 @@
+.sidebarWrap {
+  width: var(--sidebar-width, 260px);
+  padding: 4px 14px;
+  position: sticky;
+  top: 100px;
+  height: calc(100vh - 120px);
+  overflow: auto;
+}
+
+.customizable {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+}
+
+.customLabel {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.section {
+  padding: 6px 0 0;
+}
+
+/* Header row */
+.header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px 0; 
+  align-items: center;
+  margin-bottom: 4px;      /* Space between header & All */
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+/* Chevron icon */
+.chev {
+  font-size: 14px;
+  transition: transform 0.2s ease;
+}
+
+.rot {
+  transform: rotate(180deg);
+}
+
+/* "All" label (always visible) */
+.smallLabel {
+  font-size: 14px;
+  font-weight: 400;
+  color: #555;
+  padding: 2px 0 10px;     /* Figma spacing fix */
+}
+
+/* Content collapsible area */
+.content {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 260ms ease;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-bottom: 0;
+  margin-top: -4px;        /* Makes options appear attached to "All" */
+}
+
+.open {
+  max-height: 400px;       /* Enough for your longest section */
+}
+
+/* Unselect All */
+.unselect {
+  background: none;
+  border: none;
+  color: #868686;
+  font-size: 13px;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* Option checkbox row */
+.option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  color: #222;
+}
+
+.checkbox {
+  width: 16px;
+  height: 16px;
+}
+
+/* Divider */
+.separator {
+  height: 1px;
+  background: #e5e5e5;
+  margin: 16px 0 12px;
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  .sidebarWrap {
+    width: 100%;
+    height: auto;
+    position: relative;
+    top: 0;
+    padding: 0 10px;
+  }
+}

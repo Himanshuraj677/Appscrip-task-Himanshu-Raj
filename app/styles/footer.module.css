@@ -1,0 +1,169 @@
+.footer {
+  background: #000;
+  color: #fff;
+  padding-top: 40px;
+}
+
+/* ---------------- TOP SECTION ---------------- */
+.top {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  gap: 80px;
+  flex-wrap: wrap;
+}
+
+.left {
+  max-width: 520px;
+}
+
+.left h3,
+.right h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.left p {
+  font-size: 16px;
+  opacity: 0.85;
+  margin-bottom: 20px;
+}
+
+.subscribeRow {
+  display: flex;
+  gap: 16px;
+}
+
+.subscribeRow input {
+  flex: 1;
+  max-width: 370px;
+  padding: 14px;
+  background: #fff;
+  border: 1px solid #444;
+  font-size: 15px;
+  color: #000;
+}
+
+.subscribeRow button {
+  padding: 14px 26px;
+  border: 1px solid #555;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* ---------------- RIGHT SECTION ---------------- */
+.right p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+.currencyTitle {
+  margin-top: 20px;
+}
+
+.currencyRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.currencyNote {
+  font-size: 12px;
+  opacity: 0.7;
+  margin-top: 6px;
+}
+
+/* ---------------- SEPARATOR ---------------- */
+.line {
+  width: 100%;
+  height: 1px;
+  background: #333;
+  margin: 20px 0;
+}
+
+/* ---------------- BOTTOM GRID ---------------- */
+.bottom {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 20px 20px 40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 80px;
+}
+
+.column h4 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  margin: 10px 0;
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+.iconsRow img {
+  margin-right: 14px;
+}
+
+/* Payment logos */
+.payments {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ---------------- COPYRIGHT ---------------- */
+.copy {
+  text-align: center;
+  color: #888;
+  padding: 18px 0 28px;
+  border-top: 1px solid #222;
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+/* ---------------- MOBILE ---------------- */
+@media (max-width: 900px) {
+  .bottom {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .mobHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+  }
+
+  .list {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.25s ease;
+  }
+
+  .open {
+    max-height: 400px;
+  }
+
+  .rotate {
+    transform: rotate(180deg);
+  }
+
+  .column h4 {
+    margin: 0;
+  }
+}

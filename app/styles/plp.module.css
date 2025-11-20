@@ -1,0 +1,279 @@
+/* ===================== GLOBAL WRAPPER ===================== */
+.main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px 40px;
+}
+
+/* ===================== HERO SECTION ===================== */
+.hero {
+  text-align: center;
+  padding: 40px 0 20px;
+  border-bottom: 1px solid #f4f4f4;
+}
+
+.hero h1 {
+  font-size: 36px;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+.lead {
+  font-weight: 400;
+  color: #252020;
+  max-width: 760px;
+  margin: 10px auto 0;
+}
+
+/* ===================== CONTROL SECTION ===================== */
+.containerControls {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 18px 20px 0;
+}
+
+.controlsRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+
+  padding: 8px 0;
+  border-bottom: 1px solid #f4f4f4;
+}
+
+/* LEFT (DESKTOP ONLY) */
+.itemsInfo {
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.controlsLeft {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.desktopFilterBtnWrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hideFilter {
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  font-size: 15px;
+  font-weight: 400;
+  text-decoration: underline;
+  padding: 0;
+
+  color: #888792;
+}
+
+/* ===================== MOBILE CONTROLS ===================== */
+.mobileControlsBar {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .mobileControlsBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 0;
+    width: 100%;
+  }
+
+  .mobileFilterBtn {
+    font-size: 14px;
+    font-weight: 700;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+  }
+
+  .vertLine {
+    width: 1px;
+    height: 18px;
+    background: #ccc;
+  }
+}
+
+/* ===================== SORT DROPDOWNS ===================== */
+.sortWrap,
+.sortWrapMobile {
+  position: relative;
+}
+
+.sortBtn,
+.sortBtnMobile {
+  background: none;
+  border: none;
+  padding: 0;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.chev,
+.chevMobile {
+  transition: transform 0.2s ease;
+}
+
+.chev.open,
+.chevMobile.open {
+  transform: rotate(180deg);
+}
+
+/* Dropdown floating box */
+.sortPopup {
+  position: absolute;
+  top: 32px;
+  right: 0;
+  width: 250px;
+
+  background: #fff;
+  box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 2px;
+
+  padding: 12px 0;
+  z-index: 200;
+}
+
+.sortPopup ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sortPopup li {
+  padding: 14px 20px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sortPopup li:hover {
+  background: #f5f5f5;
+}
+
+.sortPopup .active {
+  font-weight: 700;
+}
+
+.check {
+  font-size: 16px;
+}
+
+/* ===================== CONTENT LAYOUT ===================== */
+.content {
+  display: flex;
+  gap: 24px;
+  padding-top: 22px;
+}
+
+.sidebar {
+  width: 260px;
+  flex-shrink: 0;
+}
+
+.sidebarHidden {
+  display: none;
+}
+
+.grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+/* ===================== MOBILE RESPONSIVE ===================== */
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .content {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .controlsRow {
+    border-bottom: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+}
+
+/* ===================== MOBILE DRAWER ===================== */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 80;
+}
+
+.mobileDrawer {
+  position: fixed;
+  left: 0;
+  top: 0;
+
+  width: 85%;
+  max-width: 340px;
+  height: 100vh;
+
+  background: #fff;
+  z-index: 100;
+  box-shadow: 2px 0 16px rgba(0, 0, 0, 0.12);
+
+  display: flex;
+  flex-direction: column;
+}
+
+.mobileDrawerHeader {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mobileDrawerHeader h4 {
+  margin: 0;
+}
+
+.mobileDrawerBody {
+  padding: 12px;
+  overflow-y: auto;
+}

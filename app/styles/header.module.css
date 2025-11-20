@@ -1,0 +1,120 @@
+.header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  width: 100%;
+}
+
+/* TOP ROW */
+.inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 18px 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  position: relative; /* allow absolute center */
+}
+
+/* LEFT */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* RIGHT */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+/* TRUE CENTER LOGO */
+.center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  pointer-events: none; /* prevents blocking clicks */
+}
+
+/* MOBILE MENU */
+.menuButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+@media (min-width: 769px) {
+  .menuButton {
+    display: none;
+  }
+}
+
+/* DESKTOP ONLY */
+.desktopOnly {
+  display: none;
+}
+
+@media (min-width: 769px) {
+  .desktopOnly {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+}
+
+/* LANGUAGE */
+.lang {
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* SECOND NAV ROW */
+.desktopNav {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 16px 32px;
+
+  display: none;
+  justify-content: center;
+  gap: 48px;
+
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+@media (min-width: 769px) {
+  .desktopNav {
+    display: flex;
+  }
+}
+
+/* Hide ENG + User on mobile */
+@media (max-width: 768px) {
+
+  /* Hide ENG + USER on mobile */
+  .desktopOnly {
+    display: none !important;
+  }
+
+  /* Keep center logo perfectly centered despite icons */
+  .center {
+    left: 50%;
+    transform: translateX(-50%);
+    padding-right: 40px; /* adjust if needed */
+  }
+
+  /* Prevent wrapping */
+  .right {
+    white-space: nowrap;
+  }
+}
