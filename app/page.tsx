@@ -8,7 +8,6 @@ import styles from "./styles/plp.module.css";
 export const dynamic = "force-dynamic";
 
 export default function Page() {
-  // Serve local products (SSR). Passing data as prop (serializable).
   const products = PRODUCTS;
 
   return (
@@ -24,7 +23,6 @@ export default function Page() {
           </p>
         </section>
 
-        {/* Client interactive shell */}
         <PLPClient products={products} />
 
       </main>

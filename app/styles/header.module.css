@@ -14,7 +14,7 @@
   align-items: center;
   justify-content: space-between;
 
-  position: relative; /* allow absolute center */
+  position: relative;
 }
 
 /* LEFT */
@@ -39,7 +39,7 @@
   font-size: 36px;
   font-weight: 800;
   letter-spacing: 1px;
-  pointer-events: none; /* prevents blocking clicks */
+  pointer-events: none;
 }
 
 /* MOBILE MENU */
@@ -98,22 +98,18 @@
   }
 }
 
-/* Hide ENG + User on mobile */
 @media (max-width: 768px) {
 
-  /* Hide ENG + USER on mobile */
   .desktopOnly {
     display: none !important;
   }
 
-  /* Keep center logo perfectly centered despite icons */
   .center {
     left: 50%;
     transform: translateX(-50%);
-    padding-right: 40px; /* adjust if needed */
+    padding-right: 40px;
   }
 
-  /* Prevent wrapping */
   .right {
     white-space: nowrap;
   }

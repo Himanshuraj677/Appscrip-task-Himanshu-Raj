@@ -45,7 +45,6 @@ export default function Header() {
 
       </div>
 
-      {/* SECOND ROW DESKTOP NAV */}
       <nav className={styles.desktopNav}>
         <a>SHOP</a>
         <a>SKILLS</a>

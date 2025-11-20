@@ -51,10 +51,8 @@ export default function PLPClient({ products }: Props) {
   return (
     <section className={styles.containerControls}>
 
-      {/* ================= CONTROLS ================= */}
       <div className={styles.controlsRow}>
 
-        {/* DESKTOP LEFT */}
         {!isMobile && (
           <div className={styles.controlsLeft}>
             <div className={styles.itemsInfo}>{products.length} ITEMS</div>
@@ -107,7 +105,6 @@ export default function PLPClient({ products }: Props) {
           </div>
         )}
 
-        {/* DESKTOP SORT */}
         {!isMobile && (
           <div className={styles.controlsRight}>
             <div className={styles.sortWrap} ref={desktopSortRef}>
@@ -135,17 +132,14 @@ export default function PLPClient({ products }: Props) {
         )}
       </div>
 
-      {/* ================= CONTENT ================= */}
       <div className={styles.content}>
 
-        {/* DESKTOP SIDEBAR */}
         {!isMobile && sidebarVisible && (
           <aside className={styles.sidebar}>
             <FilterSidebar />
           </aside>
         )}
 
-        {/* GRID ALWAYS HERE */}
         <div className={styles.grid}>
           {products.map((p) => (
             <ProductCard key={p.id} product={p} />
@@ -153,7 +147,6 @@ export default function PLPClient({ products }: Props) {
         </div>
       </div>
 
-      {/* ================= MOBILE DRAWER ================= */}
       {mobileDrawerOpen && (
         <>
           <div

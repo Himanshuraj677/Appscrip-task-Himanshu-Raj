@@ -17,7 +17,6 @@ export default function Footer() {
 
   return (
     <footer className={styles.footer}>
-      {/* ---------------- TOP SECTION ---------------- */}
       <div className={styles.top}>
         {/* LEFT HALF */}
         <div className={styles.left}>
@@ -30,7 +29,6 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* RIGHT HALF */}
         <div className={styles.right}>
           <h3>CONTACT US</h3>
           <p>+44 221 133 5360</p>
@@ -49,12 +47,9 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* LINE */}
       <div className={styles.line} />
 
-      {/* ---------------- BOTTOM GRID ---------------- */}
       <div className={styles.bottom}>
-        {/* Column 1 */}
         <div className={styles.column}>
           <div className={styles.mobHeader} onClick={() => toggle("muse")}>
             <h4>mettā muse</h4>
@@ -71,7 +66,6 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Column 2 */}
         <div className={styles.column}>
           <div className={styles.mobHeader} onClick={() => toggle("links")}>
             <h4>QUICK LINKS</h4>
@@ -89,7 +83,6 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Column 3 */}
         <div className={styles.column}>
           <div className={styles.mobHeader} onClick={() => toggle("follow")}>
             <h4>FOLLOW US</h4>
@@ -104,7 +97,6 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Column 4 — Payments */}
         <div className={styles.column}>
           <h4>mettā muse ACCEPTS</h4>
 
@@ -119,7 +111,6 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* ---------------- COPYRIGHT ---------------- */}
       <div className={styles.copy}>
         Copyright © {new Date().getFullYear()} mettamuse. All rights reserved.
       </div>

@@ -34,7 +34,7 @@
   cursor: pointer;
   padding: 8px 0; 
   align-items: center;
-  margin-bottom: 4px;      /* Space between header & All */
+  margin-bottom: 4px;
 }
 
 .title {
@@ -53,12 +53,11 @@
   transform: rotate(180deg);
 }
 
-/* "All" label (always visible) */
 .smallLabel {
   font-size: 14px;
   font-weight: 400;
   color: #555;
-  padding: 2px 0 10px;     /* Figma spacing fix */
+  padding: 2px 0 10px;
 }
 
 /* Content collapsible area */
@@ -70,14 +69,13 @@
   flex-direction: column;
   gap: 12px;
   padding-bottom: 0;
-  margin-top: -4px;        /* Makes options appear attached to "All" */
+  margin-top: -4px; 
 }
 
 .open {
-  max-height: 400px;       /* Enough for your longest section */
+  max-height: 400px;
 }
 
-/* Unselect All */
 .unselect {
   background: none;
   border: none;
@@ -88,7 +86,6 @@
   padding: 0;
 }
 
-/* Option checkbox row */
 .option {
   display: flex;
   align-items: center;
@@ -102,14 +99,12 @@
   height: 16px;
 }
 
-/* Divider */
 .separator {
   height: 1px;
   background: #e5e5e5;
   margin: 16px 0 12px;
 }
 
-/* Mobile */
 @media (max-width: 900px) {
   .sidebarWrap {
     width: 100%;
